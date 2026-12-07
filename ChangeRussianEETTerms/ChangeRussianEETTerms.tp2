@@ -73,6 +73,7 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Ш\|ш\)кол\(а\|ы\|е\|у\|ой\) по�
 
 REPLACE_TEXTUALLY CASE_SENSITIVE ~холм\(ы\|ов\|ам\|ами\|ах\) Умар~ ~Холм\1 Умар~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Белот~ ~Баэлот~
+
 END
 
 BEGIN ~Change popular mistakes in translations of Russian mods to confirmed EET names~
@@ -86,7 +87,7 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~Аскатл~ ~Аткатл~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Горион~ ~Горайон~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Кхалид~ ~Халид~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Эл\(\|ь\)минст\(е\|э\)р~ ~Элминстер~
-REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Ски%WBE%~ ~\1Скай\2~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Скай%WBE%~ ~\1Ски\2~	// новое		
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Уотердип~ ~Вотердип~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Имоэн~ ~Имоен~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Ха\(е\|э\)р[ ]*\(\|'\|`\)[ ]*\(Д\|д\)алис~ ~Хаэр'Далис~
@@ -104,6 +105,11 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~Элтан~ ~Эльтан~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Фел\(\|ь\)дпост~ ~Фельдепост~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Бальдур~ ~Балдур~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Э\|э\)вераск~ ~\1вереск~
+
+REPLACE_TEXTUALLY CASE_SENSITIVE ~мужчина-полурослик~ ~полурослик~	// новое
+REPLACE_TEXTUALLY CASE_SENSITIVE ~женщина-полурослик~ ~полурослица~	// новое
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Мужчина-полурослик~ ~Полурослик~	// новое
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Женщина-полурослик~ ~Полурослица~	// новое
 
 END
 
