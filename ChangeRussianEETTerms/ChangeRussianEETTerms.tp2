@@ -66,10 +66,12 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Г\|г\)ор\(\|ы\|ам\|ами\|ах\) \(�
 REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Р\|р\)авнин\(а\|ы\|е\|у\|ой\|ою\) \(Г\|г\)игантов~ ~Равнин\2 Великанов~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Антер\(\|а\|у\|ом\|е\)%WBE%~ ~\1Унтер\2\3~
 
-REPLACE_TEXTUALLY CASE_SENSITIVE ~(Призывание)~ ~(Вызывание)~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Вызов коровы\([^(]*\)(Призывание)~ ~Вызов коровы\1(Вызывание)~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~(Подчинение/призывание)~ ~(Призывание/вызывание)~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Подчинение)~ ~Призывание)~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Ш\|ш\)кол\(а\|ы\|е\|у\|ой\) подчинения~ ~\1кол\2 призывания~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~подчинение развеяно~ ~призывание развеяно~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Иммунитет: Подчинение~ ~Иммунитет: Призывание~
 
 REPLACE_TEXTUALLY CASE_SENSITIVE ~холм\(ы\|ов\|ам\|ами\|ах\) Умар~ ~Холм\1 Умар~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Белот~ ~Баэлот~
