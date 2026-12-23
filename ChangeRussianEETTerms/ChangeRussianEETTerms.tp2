@@ -73,6 +73,11 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Ш\|ш\)кол\(а\|ы\|е\|у\|ой\) по�
 
 REPLACE_TEXTUALLY CASE_SENSITIVE ~холм\(ы\|ов\|ам\|ами\|ах\) Умар~ ~Холм\1 Умар~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Белот~ ~Баэлот~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогий~ ~Лакифут~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогого~ ~Лакифута~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогому~ ~Лакифуту~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогим~ ~Лакифутом~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогом~ ~Лакифуте~
 END
 
 BEGIN ~Change popular mistakes in translations of Russian mods to confirmed EET names~
