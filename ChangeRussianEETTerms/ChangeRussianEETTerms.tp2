@@ -78,6 +78,7 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогого~ ~Лакифута~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогому~ ~Лакифуту~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогим~ ~Лакифутом~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Везученогом~ ~Лакифуте~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Ски%WBE%~ ~\1Скай\2~
 END
 
 BEGIN ~Change popular mistakes in translations of Russian mods to confirmed EET names~
@@ -91,7 +92,6 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~Аскатл~ ~Аткатл~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Горион~ ~Горайон~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Кхалид~ ~Халид~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Эл\(\|ь\)минст\(е\|э\)р~ ~Элминстер~
-REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Ски%WBE%~ ~\1Скай\2~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Уотердип~ ~Вотердип~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Имоэн~ ~Имоен~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Ха\(е\|э\)р[ ]*\(\|'\|`\)[ ]*\(Д\|д\)алис~ ~Хаэр'Далис~
