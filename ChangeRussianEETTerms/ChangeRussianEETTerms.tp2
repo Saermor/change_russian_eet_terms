@@ -112,6 +112,13 @@ REPLACE_TEXTUALLY CASE_SENSITIVE ~Фел\(\|ь\)дпост~ ~Фельдепос�
 REPLACE_TEXTUALLY CASE_SENSITIVE ~Бальдур~ ~Балдур~
 REPLACE_TEXTUALLY CASE_SENSITIVE ~\(Э\|э\)вераск~ ~\1вереск~
 
+// non-canonical edits
+REPLACE_TEXTUALLY CASE_SENSITIVE ~%WBB%Скай%WBE%~ ~\1Ски\2~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~мужчина[ -]полурослик~ ~полурослик~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~женщина[ -]полурослик~ ~полурослица~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Мужчина[ -]полурослик~ ~Полурослик~
+REPLACE_TEXTUALLY CASE_SENSITIVE ~Женщина[ -]полурослик~ ~Полурослица~
+
 END
 
 // Typography components. WeiDU regexes match bytes, not letters: a multi-byte character (Cyrillic, —, –, …, «, », •)
